@@ -34,7 +34,7 @@ $logger.addItem('user', 'acamposm')
 $logger.Write();
 ```
 
-# OR 
+### OR 
 ```powershell
 # You can write it as single statement...
 $logger = [LOGGER]::New().

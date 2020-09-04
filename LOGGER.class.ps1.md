@@ -51,3 +51,55 @@ This command outputs this line of log:
 ```
 [2020/09/04 1:39:59] wait_time="50"; device="blackbox"; ip_address="192.168.10.254"; user="acamposm"
 ```
+
+## Methods
+
+### .addItem($item, $value)
+
+### .setChannel($channel)
+
+### .setDaily()
+
+If you set this modifier, the log file will be stored as a daily log file (example: log_20200904.log)
+
+````powershell
+
+$logger = [LOGGER]::New().setDaily()
+
+```
+
+### .setLevel($level)
+
+With this modifier, you can add to the log line, a detailed information about the level or severity of the log.
+
+````powershell
+
+$logger = [LOGGER]::New().setLevel([Level]::INFORMATIONAL)
+
+```
+
+### .setMessage($message)
+
+This method allow us to add a log message to a log file. Only one message can be set, to add many, use .addItem() method.
+
+````powershell
+
+$logger = [LOGGER]::New().setMessage('Test message')
+
+```
+
+### .setPath($path)
+
+This method allow us to specify in wich folder the log file will be stored.
+
+````powershell
+
+$logger = [LOGGER]::New().setPath('C:\myScriptsDirectory\myLogsDirectory')
+
+```
+
+### .setSeparator($separator)
+
+### .toString()
+
+### .Write()

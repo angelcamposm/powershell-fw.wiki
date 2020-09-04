@@ -54,10 +54,36 @@ This command outputs this line of log:
 
 ## Methods
 
+* addItem
+* setChannel
+* setDaily
+* setLevel
+* setMessage
+* setPath
+* setSeparator
+* toString
+* Write
+
 ### .addItem($item, $value)
+
+This method is used to add a series of elements to the Log record. It can be used to add more information than a message...
+
+```powershell
+
+$logger = [LOGGER]::New().addItem('date', '2020-09-04').addItem('hour', '12:07').addItem('device', 'blackbox').addItem('user', 'acamposm')
+
+```
+
 
 ### .setChannel($channel)
 
+This method allow us to specify a Channel for the Log File, in other words, this method chages the name of the Log File.
+
+```powershell
+
+$logger = [LOGGER]::New().setChannel('requests')
+
+```
 
 ### .setDaily()
 

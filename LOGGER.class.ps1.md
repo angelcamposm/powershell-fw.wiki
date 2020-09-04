@@ -72,7 +72,7 @@ $logger = [LOGGER]::New().setDaily()
 
 With this modifier, you can add to the log line, a detailed information about the level or severity of the log.
 
-````powershell
+```powershell
 
 $logger = [LOGGER]::New().setLevel([Level]::INFORMATIONAL)
 
@@ -82,7 +82,7 @@ $logger = [LOGGER]::New().setLevel([Level]::INFORMATIONAL)
 
 This method allow us to add a log message to a log file. Only one message can be set, to add many, use .addItem() method.
 
-````powershell
+```powershell
 
 $logger = [LOGGER]::New().setMessage('Test message')
 
@@ -92,7 +92,7 @@ $logger = [LOGGER]::New().setMessage('Test message')
 
 This method allow us to specify in wich folder the log file will be stored.
 
-````powershell
+```powershell
 
 $logger = [LOGGER]::New().setPath('C:\myScriptsDirectory\myLogsDirectory')
 

@@ -54,15 +54,16 @@ This command outputs this line of log:
 
 ## Methods
 
-* [addItem](#addItemitemvalue)
+* [addItem](#addItemitem-value)
 * [setChannel](#setChannelchannel)
-* [setDaily]()
-* [setLevel]()
-* [setMessage]()
-* [setPath]()
-* [setSeparator]()
-* [toString]()
-* [Write]()
+* [setDaily](#setDaily)
+* [setLevel](#setLevellevel)
+* [setMessage](#setMessagemessage)
+* [setPath](#setPathpath)
+* [setSeparator](#setSeparatorseparator)
+* [outHost](#outHost)
+* [outString](#toString)
+* [Write](#Write)
 
 #### .addItem($item, $value)
 

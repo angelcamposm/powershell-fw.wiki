@@ -17,7 +17,7 @@ Import that class with dot sourcing... (example with file stored in C:\scripts)
 * [setPath](#setpathpath)
 * [setSeparator](#setseparatorseparator)
 * [outHost](#outhost)
-* [outString](#tostring)
+* [toString](#tostring)
 * [Write](#write)
 
 #### .addItem($item, $value)
@@ -88,7 +88,7 @@ This method is an output method, allow us to print a screen message while the sc
 $logger = [LOGGER]::New().setMessage('Output message').outHost()
 ```
 
-#### .outString()
+#### .toString()
 
 This method is an output method, it returns an string with the current log message.
 

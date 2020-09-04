@@ -70,10 +70,13 @@ This method is used to add a series of elements to the Log record. It can be use
 
 ```powershell
 
-$logger = [LOGGER]::New().addItem('date', '2020-09-04').addItem('hour', '12:07').addItem('device', 'blackbox').addItem('user', 'acamposm')
+$logger = [LOGGER]::New().
+              addItem('date', '2020-09-04').
+              addItem('hour', '12:07').
+              addItem('device', 'blackbox').
+              addItem('user', 'acamposm')
 
 ```
-
 
 ### .setChannel($channel)
 
@@ -139,7 +142,32 @@ $logger = [LOGGER]::New().setSeparator('|')
 
 ```
 
+### .outHost()
 
-### .toString()
+This method is an output method, allow us to print a screen message while the script is running.
+
+```powershell
+
+$logger = [LOGGER]::New().setMessage('Output message').outHost()
+
+```
+
+### .outString()
+
+This method is an output method, it returns an string with the current log message.
+
+```powershell
+
+$logger = [LOGGER]::New().setMessage('Output message').outString()
+
+``` 
 
 ### .Write()
+
+This method is an output method, it writes the current Log to the Log File.
+
+```powershell
+
+$logger = [LOGGER]::New().setMessage('Output message').Write()
+
+```

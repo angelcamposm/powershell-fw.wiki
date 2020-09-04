@@ -54,7 +54,7 @@ This command outputs this line of log:
 
 ## Methods
 
-* addItem
+* [addItem](https://github.com/angelcamposm/powershell-fw/wiki/LOGGER.class.ps1#addItem)
 * setChannel
 * setDaily
 * setLevel

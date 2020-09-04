@@ -58,6 +58,7 @@ This command outputs this line of log:
 
 ### .setChannel($channel)
 
+
 ### .setDaily()
 
 If you set this modifier, the log file will be stored as a daily log file (example: log_20200904.log)
@@ -67,6 +68,7 @@ If you set this modifier, the log file will be stored as a daily log file (examp
 $logger = [LOGGER]::New().setDaily()
 
 ```
+
 
 ### .setLevel($level)
 
@@ -78,6 +80,7 @@ $logger = [LOGGER]::New().setLevel([Level]::INFORMATIONAL)
 
 ```
 
+
 ### .setMessage($message)
 
 This method allow us to add a log message to a log file. Only one message can be set, to add many, use .addItem() method.
@@ -88,6 +91,7 @@ $logger = [LOGGER]::New().setMessage('Test message')
 
 ```
 
+
 ### .setPath($path)
 
 This method allow us to specify in wich folder the log file will be stored.
@@ -97,8 +101,18 @@ This method allow us to specify in wich folder the log file will be stored.
 $logger = [LOGGER]::New().setPath('C:\myScriptsDirectory\myLogsDirectory')
 
 ```
-
+  
+  
 ### .setSeparator($separator)
+
+This method allow us to specify what separator must be used to separate each log item, by default semicolon is used.
+
+```powershell
+
+$logger = [LOGGER]::New().setSeparator('|')
+
+```
+
 
 ### .toString()
 

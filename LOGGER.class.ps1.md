@@ -1,4 +1,3 @@
-# LOGGER.class.ps1
 
 ## Dot Source
 

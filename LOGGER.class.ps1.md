@@ -62,7 +62,7 @@ This command outputs this line of log:
 
 If you set this modifier, the log file will be stored as a daily log file (example: log_20200904.log)
 
-````powershell
+```powershell
 
 $logger = [LOGGER]::New().setDaily()
 

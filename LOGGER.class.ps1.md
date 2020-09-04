@@ -64,7 +64,7 @@ This command outputs this line of log:
 * toString
 * Write
 
-### .addItem($item, $value)
+#### .addItem($item, $value)
 
 This method is used to add a series of elements to the Log record. It can be used to add more information than a message...
 
@@ -78,7 +78,7 @@ $logger = [LOGGER]::New().
 
 ```
 
-### .setChannel($channel)
+#### .setChannel($channel)
 
 This method allow us to specify a Channel for the Log File, in other words, this method chages the name of the Log File.
 
@@ -88,7 +88,7 @@ $logger = [LOGGER]::New().setChannel('requests')
 
 ```
 
-### .setDaily()
+#### .setDaily()
 
 If you set this modifier, the log file will be stored as a daily log file (example: log_20200904.log)
 
@@ -98,8 +98,7 @@ $logger = [LOGGER]::New().setDaily()
 
 ```
 
-
-### .setLevel($level)
+#### .setLevel($level)
 
 With this modifier, you can add to the log line, a detailed information about the level or severity of the log.
 
@@ -109,8 +108,7 @@ $logger = [LOGGER]::New().setLevel([Level]::INFORMATIONAL)
 
 ```
 
-
-### .setMessage($message)
+#### .setMessage($message)
 
 This method allow us to add a log message to a log file. Only one message can be set, to add many, use .addItem() method.
 
@@ -120,8 +118,7 @@ $logger = [LOGGER]::New().setMessage('Test message')
 
 ```
 
-
-### .setPath($path)
+#### .setPath($path)
 
 This method allow us to specify in wich folder the log file will be stored.
 
@@ -131,8 +128,7 @@ $logger = [LOGGER]::New().setPath('C:\myScriptsDirectory\myLogsDirectory')
 
 ```
   
-  
-### .setSeparator($separator)
+#### .setSeparator($separator)
 
 This method allow us to specify what separator must be used to separate each log item, by default semicolon is used.
 
@@ -142,7 +138,7 @@ $logger = [LOGGER]::New().setSeparator('|')
 
 ```
 
-### .outHost()
+#### .outHost()
 
 This method is an output method, allow us to print a screen message while the script is running.
 
@@ -152,7 +148,7 @@ $logger = [LOGGER]::New().setMessage('Output message').outHost()
 
 ```
 
-### .outString()
+#### .outString()
 
 This method is an output method, it returns an string with the current log message.
 
@@ -162,7 +158,7 @@ $logger = [LOGGER]::New().setMessage('Output message').outString()
 
 ``` 
 
-### .Write()
+#### .Write()
 
 This method is an output method, it writes the current Log to the Log File.
 

@@ -54,15 +54,15 @@ This command outputs this line of log:
 
 ## Methods
 
-* [addItem](https://github.com/angelcamposm/powershell-fw/wiki/LOGGER.class.ps1#addItem)
-* setChannel
-* setDaily
-* setLevel
-* setMessage
-* setPath
-* setSeparator
-* toString
-* Write
+* [addItem](#addItemitemvalue)
+* [setChannel](#setChannelchannel)
+* [setDaily]()
+* [setLevel]()
+* [setMessage]()
+* [setPath]()
+* [setSeparator]()
+* [toString]()
+* [Write]()
 
 #### .addItem($item, $value)
 
